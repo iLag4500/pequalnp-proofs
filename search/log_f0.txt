@@ -1,0 +1,14 @@
+tests: 430 (52 true, 378 false)
+sanity: the 64-gate construction has 0 violations on 64 gates
+best one-gate deletion from the construction: 1 violations
+Traceback (most recent call last):
+  File "C:\Users\Liam\.lmstudio\scratchpads\h1\search\pg23.py", line 171, in <module>
+    b = anneal(sg, oo, rng, first=first)
+  File "C:\Users\Liam\.lmstudio\scratchpads\h1\search\pg23.py", line 112, in anneal
+    nc = cost(g, o)
+  File "C:\Users\Liam\.lmstudio\scratchpads\h1\search\pg23.py", line 46, in cost
+    ms = masks_of(gates)
+  File "C:\Users\Liam\.lmstudio\scratchpads\h1\search\pg23.py", line 41, in masks_of
+    ms.append((ms[i1] & ms[i2]) if op == 0 else (ms[i1] | ms[i2]))
+                                                          ~~^^^^
+IndexError: list index out of range
